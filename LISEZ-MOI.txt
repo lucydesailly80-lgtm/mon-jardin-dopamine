@@ -1,0 +1,18 @@
+MON JARDIN DOPAMINE — application web installable
+
+Contenu :
+- index.html : application
+- manifest.webmanifest : identité installable
+- sw.js : fonctionnement hors connexion après première visite
+- icons/ : icônes Android
+
+IMPORTANT : pour être installée comme une vraie application Android, cette PWA doit être publiée à une adresse HTTPS. Ouvrir directement index.html depuis le téléphone ne suffit pas pour l'installation PWA.
+
+Publication gratuite possible avec GitHub Pages :
+1. Créer un compte GitHub (si nécessaire) et un nouveau dépôt public nommé mon-jardin-dopamine.
+2. Téléverser tous les fichiers et le dossier icons à la racine du dépôt.
+3. Dans Settings > Pages, choisir Deploy from a branch, puis main et /(root), enregistrer.
+4. Attendre l'adresse HTTPS fournie par GitHub Pages.
+5. Ouvrir cette adresse dans Chrome sur Android > menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+
+Les points et les fleurs sont enregistrés localement sur le téléphone via le navigateur. Ils ne sont pas synchronisés entre appareils. Ne pas effacer les données du site si vous voulez conserver la progression.
