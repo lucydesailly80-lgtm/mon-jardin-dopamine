@@ -1,0 +1,11 @@
+MON JARDIN DOPAMINE — VERSION 2
+
+Nouveautés :
+- Surprises à débloquer après 3, 8 et 15 petites victoires.
+- Bouton pour annuler la dernière mission cochée par erreur.
+- Petite animation de félicitation à chaque victoire.
+- Mise à jour du cache pour que la nouvelle version remplace plus facilement l’ancienne.
+
+Pour mettre à jour le site GitHub Pages : téléverser le contenu du dossier mon_jardin_dopamine à la racine du dépôt existant et valider le commit. Ne pas supprimer le dépôt.
+
+Les points, fleurs et missions déjà cochées sont conservés sur le téléphone : la version 2 garde la même clé de sauvegarde locale.
